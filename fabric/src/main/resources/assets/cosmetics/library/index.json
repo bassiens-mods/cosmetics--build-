@@ -1,0 +1,132 @@
+[
+ {
+  "id": 201,
+  "kind": "hat",
+  "name": "Bear Hat"
+ },
+ {
+  "id": 202,
+  "kind": "hat",
+  "name": "Blackhole Halo"
+ },
+ {
+  "id": 203,
+  "kind": "hat",
+  "name": "Frog Hat"
+ },
+ {
+  "id": 204,
+  "kind": "hat",
+  "name": "Pilot Hat"
+ },
+ {
+  "id": 210,
+  "kind": "wings",
+  "name": "Archangel Wings"
+ },
+ {
+  "id": 211,
+  "kind": "wings",
+  "name": "Balloon Wings"
+ },
+ {
+  "id": 212,
+  "kind": "wings",
+  "name": "Blackhole Wings"
+ },
+ {
+  "id": 213,
+  "kind": "wings",
+  "name": "Butterfly Wings"
+ },
+ {
+  "id": 214,
+  "kind": "wings",
+  "name": "Draco Wings"
+ },
+ {
+  "id": 215,
+  "kind": "wings",
+  "name": "Rocket Wings"
+ },
+ {
+  "id": 216,
+  "kind": "wings",
+  "name": "Steampunk Wings"
+ },
+ {
+  "id": 217,
+  "kind": "wings",
+  "name": "Techno Wings"
+ },
+ {
+  "id": 220,
+  "kind": "pet",
+  "name": "Axolotl Pet"
+ },
+ {
+  "id": 221,
+  "kind": "pet",
+  "name": "Big Cat Pet"
+ },
+ {
+  "id": 222,
+  "kind": "pet",
+  "name": "Capybara Pet"
+ },
+ {
+  "id": 223,
+  "kind": "pet",
+  "name": "Dragon Pet"
+ },
+ {
+  "id": 224,
+  "kind": "pet",
+  "name": "Frog Custom Pet"
+ },
+ {
+  "id": 225,
+  "kind": "pet",
+  "name": "Guinea Pig Pet"
+ },
+ {
+  "id": 226,
+  "kind": "pet",
+  "name": "Panda Pet"
+ },
+ {
+  "id": 227,
+  "kind": "pet",
+  "name": "Patrick Pet"
+ },
+ {
+  "id": 228,
+  "kind": "pet",
+  "name": "Pig Pet"
+ },
+ {
+  "id": 229,
+  "kind": "pet",
+  "name": "Spongebob Pet"
+ },
+ {
+  "id": 230,
+  "kind": "pet",
+  "name": "Bigear Goat Pet"
+ },
+ {
+  "id": 231,
+  "kind": "pet",
+  "name": "Chekushka Pet"
+ },
+ {
+  "id": 232,
+  "kind": "pet",
+  "name": "Owl Jump Rope Pet"
+ },
+ {
+  "id": 233,
+  "kind": "pet",
+  "name": "UFO Pet"
+ }
+]

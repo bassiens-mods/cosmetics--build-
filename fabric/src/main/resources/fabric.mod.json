@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "figura",
+  "version": "${version}",
+  "name": "Cosmetics",
+  "description": "Wardrobe for your own avatars and cosmetics, built on the Figura avatar engine.",
+  "authors": [
+    "skyrina",
+    "lumelia",
+    "UnlikePaladin",
+    "omoflop"
+  ],
+  "contributors": [
+    "TooManyLimits",
+    "Lexize",
+    "KitCat962",
+    "Manuel-3",
+    "superpowers04",
+    "auriafoxgirl",
+    "applejuiceyy"
+  ],
+  "contact": {
+    "homepage": "https://github.com/FiguraMC/Figura",
+    "issues": "https://github.com/FiguraMC/Figura/issues"
+  },
+  "license": "Polyform-Noncommercial-1.0.0",
+  "icon": "assets/figura/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "org.figuramc.figura.fabric.FiguraModFabric",
+      "dev.bassiens.cosmetics.CosmeticMod"
+    ],
+    "modmenu": [
+      "dev.bassiens.cosmetics.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "figura.mixins.json",
+    "figura-common.mixins.json",
+    "cosmetics.mixins.json"
+  ],
+  "depends": {
+    "java": ">=${java_version}",
+    "minecraft": "<=${minecraft_version} >1.21.1",
+    "fabricloader": ">=0.15",
+    "fabric-api": "*"
+  },
+  "conflicts": {
+    "immersive_portals": "*",
+    "canvas": "*",
+    "immediatelyfast": "*"
+  },
+  "breaks": {
+    "figurav5addon": "*",
+    "cosmetics": "*"
+  },
+  "custom": {
+    "assets_version": "${assets_version}",
+    "modmenu": {
+      "links": {
+        "Discord": "https://discord.figuramc.org/",
+        "Ko-fi": "https://ko-fi.com/skyrina",
+        "Open Collective": "https://opencollective.com/figura",
+        "Modrinth": "https://modrinth.com/mod/figura/",
+        "GitHub": "https://github.com/FiguraMC/Figura"
+      }
+    }
+  }
+}

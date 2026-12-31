@@ -1,0 +1,8 @@
+The 26 hats, wings and pets in fabric/src/main/resources/assets/cosmetics/library/ come from
+bassiens-mods/enough-visual-port-1.21.4-to.1.21.11-fabric (assets/pulsecosmetics).
+The repository owner states that they made them. Each model.json credits "EnoughVisuals".
+
+
+The avatar engine (common/, fabric/) is FiguraMC/Figura, branch 1.21.11 (commit be5f5b3), under
+PolyForm Noncommercial 1.0.0 (LICENSE.md, CREDITS). Changes here: no online backend, the
+wardrobe menu and item layer in dev/bassiens/cosmetics, and the build settings.
